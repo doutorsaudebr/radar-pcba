@@ -1,0 +1,10 @@
+<dialog id="tutor" aria-labelledby="ttitle">
+<div class="t-head"><div class="t-logo"><img src="mark.svg" alt="" width="32"><div><h2 id="ttitle">Tutor IA grátis</h2><span id="t-role"></span></div></div><div class="t-tools"><button data-tutor="clear">Nova conversa</button><button data-tutor="close" aria-label="Fechar tutor"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div></div>
+<div id="tMode"><div class="modeLabel"><span class="modeDot"></span><strong id="tCurrent">Tutor local</strong><button type="button" id="tModeHelp" aria-controls="tMore" aria-expanded="false">Como funciona?</button></div>
+<div id="tMore" hidden><p id="modeInfo"></p></div>
+<div id="tChoices" hidden><button id="tLocal" aria-pressed="true">Local</button><button id="tCloud" aria-pressed="false">OpenAI</button><span id="tRemaining"></span></div></div>
+<div id="tmessages" role="log" aria-live="polite" aria-label="Conversa de estudo"></div>
+<div class="t-bottom"><div class="t-prompt"><button data-tutor="pattern">O que mais cai?</button><button data-tutor="national">Estados</button><button data-tutor="wrong">Meus erros</button><button data-tutor="mock">Simulado</button></div>
+<form id="tform"><input id="ttext" type="text" autocomplete="off" maxlength="320" placeholder="Pergunte sobre a prova ou o seu treino" aria-label="Pergunta ao tutor" required><button class="primary" type="submit">Enviar</button></form>
+<small id="tNotice">As perguntas ficam neste navegador. Confira as fontes antes de estudar.</small></div>
+</dialog>
